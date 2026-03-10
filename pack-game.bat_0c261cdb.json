@@ -1,0 +1,60 @@
+{
+  "filePath": "c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\pack-game.bat",
+  "fileName": "pack-game.bat",
+  "changeType": "modify",
+  "addedLines": 21,
+  "removedLines": 0,
+  "status": "pending",
+  "diff": "Index: c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\pack-game.bat\n===================================================================\n--- c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\pack-game.bat\toriginal\n+++ c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\pack-game.bat\tmodified\n@@ -1,1 +1,21 @@\n-\r\n\\ No newline at end of file\n+@echo off\r\n+echo 正在打包游戏文件...\r\n+echo.\r\n+\r\n+:: 创建打包目录\r\n+if not exist \"pack\" mkdir pack\r\n+\r\n+:: 复制所有必要文件到pack目录\r\n+copy /Y \"index.html\" \"pack\\\" >nul\r\n+copy /Y \"styles.css\" \"pack\\\" >nul\r\n+copy /Y \"game.js\" \"pack\\\" >nul\r\n+copy /Y \"README.md\" \"pack\\\" >nul\r\n+\r\n+echo ✓ 文件已打包到 pack 文件夹\r\n+echo.\r\n+echo 使用方法：\r\n+echo 1. 将 pack 文件夹发送给任何人\r\n+echo 2. 接收后打开 pack\\index.html 即可游戏\r\n+echo 3. 无需网络，完全离线可用\r\n+echo.\r\n+pause\r\n",
+  "versionId": "19",
+  "timestamp": 1773114795296,
+  "ideState": {
+    "editCodeData": {
+      "diffAreas": [
+        {
+          "diffareaid": "4",
+          "type": "DiffZone",
+          "originalCode": "",
+          "startLine": 1,
+          "endLine": 22,
+          "_diffOfId": {
+            "18": {
+              "type": "insertion",
+              "startLine": 1,
+              "endLine": 3,
+              "originalStartLine": 1,
+              "originalEndLine": 0,
+              "originalCode": "",
+              "code": "@echo off\necho 正在打包游戏文件...\necho.",
+              "diffid": "18",
+              "diffareaid": "4"
+            },
+            "19": {
+              "type": "insertion",
+              "startLine": 5,
+              "endLine": 22,
+              "originalStartLine": 2,
+              "originalEndLine": 1,
+              "originalCode": "",
+              "code": ":: 创建打包目录\nif not exist \"pack\" mkdir pack\n\n:: 复制所有必要文件到pack目录\ncopy /Y \"index.html\" \"pack\\\" >nul\ncopy /Y \"styles.css\" \"pack\\\" >nul\ncopy /Y \"game.js\" \"pack\\\" >nul\ncopy /Y \"README.md\" \"pack\\\" >nul\n\necho ✓ 文件已打包到 pack 文件夹\necho.\necho 使用方法：\necho 1. 将 pack 文件夹发送给任何人\necho 2. 接收后打开 pack\\index.html 即可游戏\necho 3. 无需网络，完全离线可用\necho.\npause\n",
+              "diffid": "19",
+              "diffareaid": "4"
+            }
+          }
+        }
+      ],
+      "originalFileContent": "@echo off\necho 正在打包游戏文件...\necho.\n\n:: 创建打包目录\nif not exist \"pack\" mkdir pack\n\n:: 复制所有必要文件到pack目录\ncopy /Y \"index.html\" \"pack\\\" >nul\ncopy /Y \"styles.css\" \"pack\\\" >nul\ncopy /Y \"game.js\" \"pack\\\" >nul\ncopy /Y \"README.md\" \"pack\\\" >nul\n\necho ✓ 文件已打包到 pack 文件夹\necho.\necho 使用方法：\necho 1. 将 pack 文件夹发送给任何人\necho 2. 接收后打开 pack\\index.html 即可游戏\necho 3. 无需网络，完全离线可用\necho.\npause\n"
+    },
+    "commandBarState": {
+      "sortedDiffZoneIds": [
+        "4"
+      ],
+      "sortedDiffIds": [
+        "18",
+        "19"
+      ],
+      "isStreaming": false,
+      "diffIdx": 0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "filePath": "c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\edgeone.json",
+  "fileName": "edgeone.json",
+  "changeType": "create",
+  "addedLines": 8,
+  "removedLines": 0,
+  "status": "pending",
+  "diff": "Index: c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\edgeone.json\n===================================================================\n--- c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\edgeone.json\toriginal\n+++ c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\edgeone.json\tmodified\n@@ -0,0 +1,8 @@\n+{\r\n+  \"name\": \"perler-beads-game\",\r\n+  \"version\": \"1.0.0\",\r\n+  \"description\": \"拼豆手机游戏\",\r\n+  \"scripts\": {\r\n+    \"deploy\": \"edgeone deploy\"\r\n+  }\r\n+}\r\n",
+  "versionId": "21",
+  "timestamp": 1773114795304,
+  "ideState": {
+    "editCodeData": {
+      "diffAreas": [
+        {
+          "diffareaid": "5",
+          "type": "DiffZone",
+          "originalCode": "",
+          "startLine": 1,
+          "endLine": 9,
+          "_diffOfId": {
+            "21": {
+              "type": "insertion",
+              "startLine": 1,
+              "endLine": 8,
+              "originalStartLine": 1,
+              "originalEndLine": 0,
+              "originalCode": "",
+              "code": "{\n  \"name\": \"perler-beads-game\",\n  \"version\": \"1.0.0\",\n  \"description\": \"拼豆手机游戏\",\n  \"scripts\": {\n    \"deploy\": \"edgeone deploy\"\n  }\n}",
+              "diffid": "21",
+              "diffareaid": "5"
+            }
+          }
+        }
+      ],
+      "originalFileContent": "{\n  \"name\": \"perler-beads-game\",\n  \"version\": \"1.0.0\",\n  \"description\": \"拼豆手机游戏\",\n  \"scripts\": {\n    \"deploy\": \"edgeone deploy\"\n  }\n}\n"
+    },
+    "commandBarState": {
+      "sortedDiffZoneIds": [
+        "5"
+      ],
+      "sortedDiffIds": [
+        "21"
+      ],
+      "isStreaming": false,
+      "diffIdx": 0
+    }
+  }
+}

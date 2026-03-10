@@ -1,0 +1,60 @@
+{
+  "filePath": "c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\GITHUB_GUIDE.md",
+  "fileName": "GITHUB_GUIDE.md",
+  "changeType": "modify",
+  "addedLines": 78,
+  "removedLines": 0,
+  "status": "pending",
+  "diff": "Index: c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\GITHUB_GUIDE.md\n===================================================================\n--- c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\GITHUB_GUIDE.md\toriginal\n+++ c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\GITHUB_GUIDE.md\tmodified\n@@ -1,1 +1,78 @@\n-\r\n\\ No newline at end of file\n+# GitHub 仓库创建和部署指南\r\n+\r\n+## 方案1：手动创建 GitHub 仓库（推荐）\r\n+\r\n+### 第一步：创建 GitHub 仓库\r\n+1. 访问 https://github.com/new\r\n+2. 仓库名称：`perler-beads-game`\r\n+3. 选择 **Public**（公开）\r\n+4. 勾选 **Initialize this repository with a README**\r\n+5. 点击 **Create repository**\r\n+\r\n+### 第二步：上传文件\r\n+1. 在创建的仓库页面，点击 **Add file** → **Upload files**\r\n+2. 上传以下文件：\r\n+   - `index.html`\r\n+   - `styles.css`\r\n+   - `game.js`\r\n+   - `README.md`\r\n+   - `.gitignore`\r\n+3. 填写提交信息，点击 **Commit changes**\r\n+\r\n+### 第三步：部署到 EdgeOne Pages\r\n+1. 访问腾讯云 EdgeOne Pages 控制台\r\n+2. 点击 **创建站点**\r\n+3. 选择 **从 GitHub 创建**\r\n+4. 授权并选择刚创建的仓库\r\n+5. 选择构建类型为 **静态网站**\r\n+6. 点击 **部署**\r\n+\r\n+### 第四步：获取访问链接\r\n+部署成功后，你会得到一个免费域名，例如：\r\n+`https://perler-beads-game.pages.edgeone.app`\r\n+\r\n+---\r\n+\r\n+## 方案2：使用 GitHub Desktop（无需命令行）\r\n+\r\n+### 步骤：\r\n+1. 下载并安装 GitHub Desktop\r\n+2. 登录你的 GitHub 账号\r\n+3. 点击 **File** → **New Repository**\r\n+4. 选择游戏文件夹\r\n+5. 点击 **Publish repository**\r\n+6. 然后按方案一的第三步部署到 EdgeOne Pages\r\n+\r\n+---\r\n+\r\n+## 文件结构\r\n+```\r\n+perler-beads-game/\r\n+├── index.html       # 主页面\r\n+├── styles.css       # 样式文件\r\n+├── game.js          # 游戏逻辑\r\n+├── README.md        # 说明文档\r\n+├── .gitignore       # Git忽略文件\r\n+└── edgeone.json     # EdgeOne配置（可选）\r\n+```\r\n+\r\n+---\r\n+\r\n+## 部署后的访问方式\r\n+1. 直接访问分配的免费域名\r\n+2. 可以在微信中分享链接\r\n+3. 手机浏览器打开即可游玩\r\n+4. 无需安装，即点即玩\r\n+\r\n+---\r\n+\r\n+## 更新游戏\r\n+如果后续要更新游戏：\r\n+1. 修改游戏文件\r\n+2. 提交到 GitHub 仓库\r\n+3. EdgeOne Pages 会自动重新部署\r\n+4. 访问链接自动更新\r\n+\r\n+---\r\n+\r\n+需要帮助？联系：AI助手\r\n",
+  "versionId": "29",
+  "timestamp": 1773114795306,
+  "ideState": {
+    "editCodeData": {
+      "diffAreas": [
+        {
+          "diffareaid": "7",
+          "type": "DiffZone",
+          "originalCode": "",
+          "startLine": 1,
+          "endLine": 79,
+          "_diffOfId": {
+            "28": {
+              "type": "insertion",
+              "startLine": 1,
+              "endLine": 1,
+              "originalStartLine": 1,
+              "originalEndLine": 0,
+              "originalCode": "",
+              "code": "# GitHub 仓库创建和部署指南",
+              "diffid": "28",
+              "diffareaid": "7"
+            },
+            "29": {
+              "type": "insertion",
+              "startLine": 3,
+              "endLine": 79,
+              "originalStartLine": 2,
+              "originalEndLine": 1,
+              "originalCode": "",
+              "code": "## 方案1：手动创建 GitHub 仓库（推荐）\n\n### 第一步：创建 GitHub 仓库\n1. 访问 https://github.com/new\n2. 仓库名称：`perler-beads-game`\n3. 选择 **Public**（公开）\n4. 勾选 **Initialize this repository with a README**\n5. 点击 **Create repository**\n\n### 第二步：上传文件\n1. 在创建的仓库页面，点击 **Add file** → **Upload files**\n2. 上传以下文件：\n   - `index.html`\n   - `styles.css`\n   - `game.js`\n   - `README.md`\n   - `.gitignore`\n3. 填写提交信息，点击 **Commit changes**\n\n### 第三步：部署到 EdgeOne Pages\n1. 访问腾讯云 EdgeOne Pages 控制台\n2. 点击 **创建站点**\n3. 选择 **从 GitHub 创建**\n4. 授权并选择刚创建的仓库\n5. 选择构建类型为 **静态网站**\n6. 点击 **部署**\n\n### 第四步：获取访问链接\n部署成功后，你会得到一个免费域名，例如：\n`https://perler-beads-game.pages.edgeone.app`\n\n---\n\n## 方案2：使用 GitHub Desktop（无需命令行）\n\n### 步骤：\n1. 下载并安装 GitHub Desktop\n2. 登录你的 GitHub 账号\n3. 点击 **File** → **New Repository**\n4. 选择游戏文件夹\n5. 点击 **Publish repository**\n6. 然后按方案一的第三步部署到 EdgeOne Pages\n\n---\n\n## 文件结构\n```\nperler-beads-game/\n├── index.html       # 主页面\n├── styles.css       # 样式文件\n├── game.js          # 游戏逻辑\n├── README.md        # 说明文档\n├── .gitignore       # Git忽略文件\n└── edgeone.json     # EdgeOne配置（可选）\n```\n\n---\n\n## 部署后的访问方式\n1. 直接访问分配的免费域名\n2. 可以在微信中分享链接\n3. 手机浏览器打开即可游玩\n4. 无需安装，即点即玩\n\n---\n\n## 更新游戏\n如果后续要更新游戏：\n1. 修改游戏文件\n2. 提交到 GitHub 仓库\n3. EdgeOne Pages 会自动重新部署\n4. 访问链接自动更新\n\n---\n\n需要帮助？联系：AI助手\n",
+              "diffid": "29",
+              "diffareaid": "7"
+            }
+          }
+        }
+      ],
+      "originalFileContent": "# GitHub 仓库创建和部署指南\n\n## 方案1：手动创建 GitHub 仓库（推荐）\n\n### 第一步：创建 GitHub 仓库\n1. 访问 https://github.com/new\n2. 仓库名称：`perler-beads-game`\n3. 选择 **Public**（公开）\n4. 勾选 **Initialize this repository with a README**\n5. 点击 **Create repository**\n\n### 第二步：上传文件\n1. 在创建的仓库页面，点击 **Add file** → **Upload files**\n2. 上传以下文件：\n   - `index.html`\n   - `styles.css`\n   - `game.js`\n   - `README.md`\n   - `.gitignore`\n3. 填写提交信息，点击 **Commit changes**\n\n### 第三步：部署到 EdgeOne Pages\n1. 访问腾讯云 EdgeOne Pages 控制台\n2. 点击 **创建站点**\n3. 选择 **从 GitHub 创建**\n4. 授权并选择刚创建的仓库\n5. 选择构建类型为 **静态网站**\n6. 点击 **部署**\n\n### 第四步：获取访问链接\n部署成功后，你会得到一个免费域名，例如：\n`https://perler-beads-game.pages.edgeone.app`\n\n---\n\n## 方案2：使用 GitHub Desktop（无需命令行）\n\n### 步骤：\n1. 下载并安装 GitHub Desktop\n2. 登录你的 GitHub 账号\n3. 点击 **File** → **New Repository**\n4. 选择游戏文件夹\n5. 点击 **Publish repository**\n6. 然后按方案一的第三步部署到 EdgeOne Pages\n\n---\n\n## 文件结构\n```\nperler-beads-game/\n├── index.html       # 主页面\n├── styles.css       # 样式文件\n├── game.js          # 游戏逻辑\n├── README.md        # 说明文档\n├── .gitignore       # Git忽略文件\n└── edgeone.json     # EdgeOne配置（可选）\n```\n\n---\n\n## 部署后的访问方式\n1. 直接访问分配的免费域名\n2. 可以在微信中分享链接\n3. 手机浏览器打开即可游玩\n4. 无需安装，即点即玩\n\n---\n\n## 更新游戏\n如果后续要更新游戏：\n1. 修改游戏文件\n2. 提交到 GitHub 仓库\n3. EdgeOne Pages 会自动重新部署\n4. 访问链接自动更新\n\n---\n\n需要帮助？联系：AI助手\n"
+    },
+    "commandBarState": {
+      "sortedDiffZoneIds": [
+        "7"
+      ],
+      "sortedDiffIds": [
+        "28",
+        "29"
+      ],
+      "isStreaming": false,
+      "diffIdx": 0
+    }
+  }
+}

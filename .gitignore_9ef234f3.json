@@ -1,0 +1,60 @@
+{
+  "filePath": "c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\.gitignore",
+  "fileName": ".gitignore",
+  "changeType": "modify",
+  "addedLines": 19,
+  "removedLines": 0,
+  "status": "pending",
+  "diff": "Index: c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\.gitignore\n===================================================================\n--- c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\.gitignore\toriginal\n+++ c:\\Users\\Administrator\\WorkBuddy\\20260310111600\\.gitignore\tmodified\n@@ -1,1 +1,19 @@\n-\r\n\\ No newline at end of file\n+# Node modules\r\n+node_modules/\r\n+\r\n+# IDE\r\n+.vscode/\r\n+.idea/\r\n+\r\n+# OS\r\n+.DS_Store\r\n+Thumbs.db\r\n+\r\n+# Logs\r\n+*.log\r\n+\r\n+# Pack folder (deployment will use root)\r\n+pack/\r\n+\r\n+# Temporary files\r\n+*.tmp\r\n",
+  "versionId": "25",
+  "timestamp": 1773114795305,
+  "ideState": {
+    "editCodeData": {
+      "diffAreas": [
+        {
+          "diffareaid": "6",
+          "type": "DiffZone",
+          "originalCode": "",
+          "startLine": 1,
+          "endLine": 20,
+          "_diffOfId": {
+            "24": {
+              "type": "insertion",
+              "startLine": 1,
+              "endLine": 2,
+              "originalStartLine": 1,
+              "originalEndLine": 0,
+              "originalCode": "",
+              "code": "# Node modules\nnode_modules/",
+              "diffid": "24",
+              "diffareaid": "6"
+            },
+            "25": {
+              "type": "insertion",
+              "startLine": 4,
+              "endLine": 20,
+              "originalStartLine": 2,
+              "originalEndLine": 1,
+              "originalCode": "",
+              "code": "# IDE\n.vscode/\n.idea/\n\n# OS\n.DS_Store\nThumbs.db\n\n# Logs\n*.log\n\n# Pack folder (deployment will use root)\npack/\n\n# Temporary files\n*.tmp\n",
+              "diffid": "25",
+              "diffareaid": "6"
+            }
+          }
+        }
+      ],
+      "originalFileContent": "# Node modules\nnode_modules/\n\n# IDE\n.vscode/\n.idea/\n\n# OS\n.DS_Store\nThumbs.db\n\n# Logs\n*.log\n\n# Pack folder (deployment will use root)\npack/\n\n# Temporary files\n*.tmp\n"
+    },
+    "commandBarState": {
+      "sortedDiffZoneIds": [
+        "6"
+      ],
+      "sortedDiffIds": [
+        "24",
+        "25"
+      ],
+      "isStreaming": false,
+      "diffIdx": 0
+    }
+  }
+}
